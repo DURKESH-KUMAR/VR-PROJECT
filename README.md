@@ -1,72 +1,47 @@
-# 🎮 Multiplayer Game using Unreal Engine + Steam Advanced Sessions
+# 📱 XR Image Tracking AR Experience using Unity + AR Foundation
 
-This project is a **multiplayer game prototype** built using **Unreal Engine** with **Steam Advanced Sessions integration**. The game provides a **smooth and secure multiplayer experience** by leveraging **Steam's peer-to-peer networking**, eliminating the need to manually share IP addresses.
-
----
-
-## 🚀 Project Overview
-
-- **Engine**: Unreal Engine 5 (UE 4.27+ supported)
-- **Networking**: Peer-to-peer via Steam
-- **Multiplayer Framework**: Steam Advanced Sessions Plugin
-- **Purpose**: Secure, seamless, plug-and-play multiplayer experience
-
-This game enables players to host and join online sessions using their Steam accounts. The entire connection flow works with **Steam Authentication**, enhancing **player security**, **session reliability**, and simplifying the matchmaking process.
+This project is an **Augmented Reality (AR)** application built using **Unity**, **AR Foundation**, and **ARCore**, designed to deliver immersive content by recognizing real-world images and projecting videos directly on top of them in real-time.
 
 ---
 
-## 🔑 Why Steam Advanced Sessions?
+## 🔍 Project Overview
 
-Traditional multiplayer games using Unreal’s native Online Subsystem often require IP addresses for connection, which:
-- Poses **privacy concerns**
-- Requires **port forwarding** and manual setup
-
-Instead, **Steam Advanced Sessions** offers:
-- ✅ **No IP sharing** – only Steam ID required
-- ✅ **Private & public lobbies**
-- ✅ **Friend-based invites & session browser**
-- ✅ **Session stability and NAT traversal**
-- ✅ **Improved player authentication & reliability**
+- **Type**: Augmented Reality (Image Tracking)
+- **Engine**: Unity (2021.3 LTS or higher recommended)
+- **Framework**: AR Foundation
+- **Platform**: Android (ARCore)
+- **Core Concept**: Display a video overlay when a specific image is recognized by the camera in the real world.
 
 ---
 
-## ✨ Key Features
+## 🎯 Key Features
 
-- 🔗 **Steam-based login system**
-- 🧩 **Join via friends list or session browser**
-- 🛠️ **Dedicated or listen-server hosting**
-- 🎮 **Optimized for smooth multiplayer experience**
-- 🔒 **No port forwarding / IP required**
-- 📡 **Peer-to-peer architecture via Steam**
-
----
-
-## 🛠️ Technologies Used
-
-- Unreal Engine 5 / 4.27
-- Blueprints & C++
-- Steamworks SDK
-- Steam Advanced Sessions Plugin (by mordentral)
-- Epic Online Services (Optional fallback)
+- 🖼️ **Image Recognition**: Detects predefined physical images in the environment
+- 🎥 **Video Overlay**: Plays a video directly over the recognized image, creating a holographic effect
+- 📱 **ARCore Integration**: Utilizes Google's ARCore for device tracking and image detection
+- 🛠️ **AR Foundation Setup**: Cross-platform support (can be extended to iOS with ARKit)
+- 📐 **Real-world Alignment**: Accurate plane alignment and scaling of video to match the detected image
 
 ---
 
-## 🧪 How to Use
+## 🛠️ Tech Stack
 
-### 🧷 Prerequisites
+- **Unity** (2021.3 LTS or newer)
+- **AR Foundation** (4.2+)
+- **ARCore XR Plugin**
+- **Video Player Component**
+- **Image Tracking Subsystem**
 
-- Steam installed and running
-- Unreal Engine (4.27+ or UE5)
-- Plugin: [Steam Advanced Sessions](https://github.com/mordentral/AdvancedSessions)
+---
 
-### 🔧 Setup Instructions
+## 🔧 How It Works
 
-1. Clone or download this repository.
-2. Make sure Steam is running in the background.
-3. Enable the following plugins in Unreal:
-   - **Online Subsystem**
-   - **Online Subsystem Steam**
-   - **Advanced Sessions**
-   - **Advanced Steam Sessions**
+1. The app scans the environment using the device camera.
+2. When a **target image** from a reference library is detected,
+3. A **video** is automatically played on top of the detected image, aligned to match the real-world physical dimensions.
+4. If the image is lost (out of frame), the video is paused or hidden.
+
+---
+
 
 
