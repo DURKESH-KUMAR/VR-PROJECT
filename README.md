@@ -1,47 +1,21 @@
-# 📱 XR Image Tracking AR Experience using Unity + AR Foundation
+# AR Image Tracking App
 
-This project is an **Augmented Reality (AR)** application built using **Unity**, **AR Foundation**, and **ARCore**, designed to deliver immersive content by recognizing real-world images and projecting videos directly on top of them in real-time.
+> An Android app that recognises a printed image and plays a video on top of it.
 
----
+Made with Unity, AR Foundation and ARCore. Point the camera at the target image and the video appears aligned to it. This repository distributes the installable app; the Unity project is not included.
 
-## 🔍 Project Overview
+## Files
 
-- **Type**: Augmented Reality (Image Tracking)
-- **Engine**: Unity (2021.3 LTS or higher recommended)
-- **Framework**: AR Foundation
-- **Platform**: Android (ARCore)
-- **Core Concept**: Display a video overlay when a specific image is recognized by the camera in the real world.
+- `VR PROJECT.apk` - installable Android app
 
----
+## Install
 
-## 🎯 Key Features
+1. Check that your phone is on Google's [list of ARCore devices](https://developers.google.com/ar/devices).
+2. Download `VR PROJECT.apk` to the phone and allow installation from unknown sources.
+3. Open the app, allow camera access and point it at the target image.
 
-- 🖼️ **Image Recognition**: Detects predefined physical images in the environment
-- 🎥 **Video Overlay**: Plays a video directly over the recognized image, creating a holographic effect
-- 📱 **ARCore Integration**: Utilizes Google's ARCore for device tracking and image detection
-- 🛠️ **AR Foundation Setup**: Cross-platform support (can be extended to iOS with ARKit)
-- 📐 **Real-world Alignment**: Accurate plane alignment and scaling of video to match the detected image
+The target image is built into the app and is not provided separately here.
 
----
+## Author
 
-## 🛠️ Tech Stack
-
-- **Unity** (2021.3 LTS or newer)
-- **AR Foundation** (4.2+)
-- **ARCore XR Plugin**
-- **Video Player Component**
-- **Image Tracking Subsystem**
-
----
-
-## 🔧 How It Works
-
-1. The app scans the environment using the device camera.
-2. When a **target image** from a reference library is detected,
-3. A **video** is automatically played on top of the detected image, aligned to match the real-world physical dimensions.
-4. If the image is lost (out of frame), the video is paused or hidden.
-
----
-
-
-
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
